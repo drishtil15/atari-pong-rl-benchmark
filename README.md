@@ -39,8 +39,8 @@ This repository evaluates pre-trained PPO and DQN agents across 50 episodes in A
 Clone the repository and install the dependencies:
 
 ```bash
-git clone https://github.com/drishtil15/rl-pong-benchmark.git
-cd rl-pong-benchmark
+git clone https://github.com/drishtil15/atari-pong-rl-benchmark.git
+cd atari-pong-rl-benchmark
 
 # (Optional) Create and activate a virtual environment
 python3 -m venv .venv
