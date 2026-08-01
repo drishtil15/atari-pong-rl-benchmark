@@ -1,0 +1,12 @@
+# Python & Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+__pycache__/
+*.py[cod]
+
+# OS & IDE
+.DS_Store
+.idea/
+.vscode/
